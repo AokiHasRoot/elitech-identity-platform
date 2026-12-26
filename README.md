@@ -15,7 +15,7 @@ A hybrid identity and access management (IAM) lab for a fictional company, built
 | Phase | Focus | Status |
 |---|---|---|
 | [00](00-foundation) | Proxmox hosts, IP plan, tested backups | Done |
-| 01 | AD migration and second domain controller | Planned |
+| [01](01-ad-migration-dc2) | AD migration and second domain controller | In progress |
 | 02 | Windows clients, GPO, LAPS, gMSA | Planned |
 | 03 | Splunk and Sysmon logging | Planned |
 | 04 | PKI and LDAPS | Planned |
